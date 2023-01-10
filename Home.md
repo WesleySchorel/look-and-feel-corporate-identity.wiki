@@ -1,1 +1,1 @@
-Mijn werkwijze volgens de Development Livecycle: 
+Mijn werkwijze volgens de Development Livecycle: https://github.com/WesleySchorel/look-and-feel-corporate-identity/wiki/Development-Lifecycle
